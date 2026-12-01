@@ -1,0 +1,58 @@
+body
+{
+    background-image:url('bard.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.dead3
+{
+    position: absolute;
+    right: 100px;
+    justify-content: space-around;
+    font-size: 30px;
+}
+h1
+{
+    font-size: 160px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color: white;
+}
+.p1
+{
+    flex: 1;
+    min-width: 140px;
+    background: rgba(255255,255,0.85);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+.p1 img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.p1 h3
+{
+    margin: 10px 0 4px;
+    color: white;
+}
+.p1 p
+{
+    margin: 0;
+    font-size: 14px;
+    color: white;
+}
+.persons
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 40px 20px;
+}

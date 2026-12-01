@@ -1,0 +1,77 @@
+body
+{
+    background-image:url('bard.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.dead2
+{
+    position: absolute;
+    right: 100px;
+    justify-content: space-around;
+    font-size: 40px;
+}
+h1
+{
+    font-size: 160px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color: white;
+}
+#de1
+{
+    font-size: 60px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:white;
+}
+#de2
+{
+    font-size: 40px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:bisque;
+}
+#de3
+{
+     font-size: 60px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:white;
+}
+#de4
+{
+     font-size: 40px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:white
+}
+#de5
+{
+     font-size: 60px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:white;
+}
+#de6
+{
+    font-size: 40px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:white;
+}
